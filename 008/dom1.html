@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    </head>
+    <body>
+        <h1>มหาวิทยาลัยราชภัฎนคปฐม</h1>
+        <p class="welcome">ยินดีต้อนรับ</p>
+        <p id="message">สาขาวิทยาการคอมพิวเตอร์</p>
+        <p></p>
+        <p></p>
+        <p></p>
+        <img src="Npru-logo.png">
+        <script>
+            const imgElem=document.querySelector("img")
+            imgElem.src="ccc.png";
+            const element1=document.getElementById("message");
+            element1.innerHTML="<strong>Computer Scince</strong>";
+
+            const element2=document.querySelector(".welcome");
+            element2.textContent+="NPRU";
+
+            const element3=document.querySelectorAll("p");
+            element3.forEach((element) =>{
+                element.textContent = 
+                "kendo ojoe duay";
+                element.style.color = "red";
+                element.style.fontSize = "20px";
+            });
+
+            const nawElem = document.createElement
+            ("h2");
+            nameElem.textContent = "Computer Scince @NPRU";
+            const lastElem=document.body.appendChild(nawElem);
+            lastElem.remove();
+            
+        </script>
+    </body>
+</html>

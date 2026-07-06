@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <head></head>
+    <body>
+        <input type="text" id="uname" placeholder="ใส่ชื่อ">
+        <input type="email" id="email" placeholder="ใส่email">
+        <input type="password" id="password" placeholder="ใส่password">
+        <p id="showuname"></p>
+        <p id="showmassage"></p>
+        <p id="massage"></p>
+        <script>
+            const unameinput =document.getElementById("uname");
+            const emailinput =document.getElementById("email");
+            const passinput =document.getElementById("password");
+            unameinput.addEventListener("input",()=>{
+                const showpara = document.getElementById("shoeuname");
+                showpara.textContent = "welcome"+unameinput.Value+"to NPRU";
+            });
+
+            emailinput.addEventListener("input",()=>{ 
+                const showmassage = document.getElementById("message");
+                if(emailinput.Value.includes("@")){
+                    showmassage.textContent ="email : "+emailinput.Value;
+                }else{
+                    showmassage.textContent ="error";
+                }
+            })
+             passinput.addEventListener("input",()=>{
+                const showmassage = document.getElementById("massage");
+                if(passinput.Value.lenght<8){
+                    showmassage.textContent = "pass lower 8";
+                }else{
+                    showmassage.textContent="password"+passinput.Value.lenght+"ตัวอักษร";
+                }
+           })
+    
+        </script>
+    </body>
+</html>
